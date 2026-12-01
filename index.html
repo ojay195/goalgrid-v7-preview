@@ -12,8 +12,21 @@
 <div class="section-head"><h3 id="resultsTitle">ALL UPCOMING FIXTURES</h3><small id="shown"></small></div><div id="matches"></div>
 <footer class="footer">GoalGrid · Version 7 · Correct scores are estimates, not certainties.<br>Data: Open Matchday · Personal non-commercial use · Kickoff times shown in East Africa Time (EAT).</footer>
 </main><script>
-
-const leagues=["Premier League","La Liga","Bundesliga","Serie A","Ligue 1","Eredivisie","Primeira Liga","English Championship"];
+const leagues=[
+    "Premier League",
+    "La Liga",
+    "Bundesliga",
+    "Serie A",
+    "Ligue 1",
+    "Eredivisie",
+    "Primeira Liga",
+    "English Championship",
+    "Belgian Pro League",
+    "Süper Lig",
+    "Scottish Premiership",
+    "2. Bundesliga",
+    "Ligue 2"
+];
 const $=id=>document.getElementById(id);
 let data=[],selected=new Set(leagues),lastUpdated=null,usingLive=false;
 const dateKey=iso=>new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Nairobi',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(iso));
