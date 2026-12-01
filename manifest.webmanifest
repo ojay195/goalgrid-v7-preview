@@ -1,23 +1,23 @@
 {
-  "id": "./",
-  "name": "GoalGrid V7 Football Predictions",
-  "short_name": "GoalGrid V7",
-  "description": "Football fixtures and predictions powered by the locked V7 engine.",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/goalgrid-v7-preview/",
+  "name": "GoalGrid V7 Expanded",
+  "short_name": "V7 Expanded",
+  "description": "Football fixtures and predictions across 13 domestic leagues, powered by the locked V7 engine.",
+  "start_url": "/goalgrid-v7-preview/",
+  "scope": "/goalgrid-v7-preview/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#071b2c",
   "theme_color": "#071b2c",
   "icons": [
     {
-      "src": "icons/icon-192.png",
+      "src": "/goalgrid-v7-preview/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "/goalgrid-v7-preview/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
